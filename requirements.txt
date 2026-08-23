@@ -1,6 +1,2 @@
 Flask
 gunicorn
-
-Flask is our web framework.
-
-gunicorn will be used to run the application on Render.
